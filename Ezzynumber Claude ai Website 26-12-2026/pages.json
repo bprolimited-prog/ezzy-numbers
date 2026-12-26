@@ -1,0 +1,22 @@
+{
+  "delivery": {
+    "title": "Delivery",
+    "text": "We are preparing this page. Please email help@ezzynumbers.co.uk with any questions."
+  },
+  "returns": {
+    "title": "Returns and refunds",
+    "text": "We are preparing this page. Please email help@ezzynumbers.co.uk with any questions."
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "text": "We are preparing this page. Please email help@ezzynumbers.co.uk with any questions."
+  },
+  "terms": {
+    "title": "Terms and conditions",
+    "text": "We are preparing this page. Please email help@ezzynumbers.co.uk with any questions."
+  },
+  "success": {
+    "title": "Thank you for your order",
+    "text": "Your payment has been submitted. We will email you about dispatch."
+  }
+}
